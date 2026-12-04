@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Care Hospital</title>
+</head>
+<body>
+
+    <header>
+        <h1>City Care Hospital</h1>
+        <p>Your Health, Our Priority</p>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#doctors">Doctors</a></li>
+                <li><a href="#appointment">Appointment</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome to City Care Hospital</h2>
+            <p>We provide quality healthcare services with experienced doctors
+               and modern medical facilities.</p>
+        </section>
+
+        <section id="services">
+            <h2>Our Hospital Services</h2>
+
+            <article>
+                <h3>Cardiology</h3>
+                <p>Advanced heart care and treatment.</p>
+            </article>
+
+            <article>
+                <h3>Neurology</h3>
+                <p>Diagnosis and treatment of nervous system disorders.</p>
+            </article>
+
+            <article>
+                <h3>Emergency Care</h3>
+                <p>24/7 emergency medical assistance.</p>
+            </article>
+        </section>
+
+        <section id="doctors">
+            <h2>Our Doctors</h2>
+
+            <article>
+                <h3>Dr. Ravi Kumar</h3>
+                <p>Cardiologist</p>
+            </article>
+
+            <article>
+                <h3>Dr. Priya Sharma</h3>
+                <p>Neurologist</p>
+            </article>
+
+            <article>
+                <h3>Dr. Arun Kumar</h3>
+                <p>General Physician</p>
+            </article>
+        </section>
+
+        <section id="appointment">
+            <h2>Book a Patient Appointment</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Patient Information</legend>
+
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name"
+                           autocomplete="name" required>
+
+                    <br><br>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email"
+                           autocomplete="email" required>
+
+                    <br><br>
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone"
+                           autocomplete="tel" pattern="[0-9]{10}"
+                           title="Enter a 10-digit phone number" required>
+
+                    <br><br>
+
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age"
+                           min="1" max="120" required>
+
+                    <br><br>
+
+                    <label for="department">Select Department:</label>
+                    <select id="department" name="department" required>
+                        <option value="">Choose Department</option>
+                        <option value="cardiology">Cardiology</option>
+                        <option value="neurology">Neurology</option>
+                        <option value="general">General Medicine</option>
+                    </select>
+
+                    <br><br>
+
+                    <label for="date">Appointment Date:</label>
+                    <input type="date" id="date" name="date" required>
+
+                    <br><br>
+
+                    <label for="message">Additional Information:</label>
+                    <textarea id="message" name="message"
+                              rows="4"></textarea>
+
+                    <br><br>
+
+                    <button type="submit">Book Appointment</button>
+                    <button type="reset">Clear Form</button>
+
+                </fieldset>
+            </form>
+        </section>
+
+    </main>
+
+    <aside>
+        <h2>Important Information</h2>
+        <p>Our emergency department is available 24/7.</p>
+    </aside>
+
+    <footer id="contact">
+        <h2>Contact Us</h2>
+        <address>
+            City Care Hospital,<br>
+            Hyderabad, Telangana, India.<br>
+            Email: <a href="mailto:info@citycare.example">info@citycare.example</a>
+        </address>
+        <p>&copy; 2026 City Care Hospital. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
